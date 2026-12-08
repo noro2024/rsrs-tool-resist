@@ -4214,6 +4214,108 @@
       "verified": true,
       "registered_at": "2026-11-18",
       "notes": "超進化後のSSS装備。右側の聖石能力は除外。"
+    },
+    {
+      "equipment_uid": "eq000323",
+      "method": "screenshot",
+      "source_file": "20261208.zip",
+      "screenshots": [
+        "IMG_4895.PNG（ステータス画面・左側固有アビリティ）",
+        "IMG_4896.PNG（アビリティ詳細画面）"
+      ],
+      "verified": true,
+      "registered_at": "2026-12-08",
+      "notes": "通常SSS。Lv.5/5、進化10/10。右側欄は除外。所持数は画像未確認のため既定値1。"
+    },
+    {
+      "equipment_uid": "eq000324",
+      "method": "screenshot",
+      "source_file": "20261208.zip",
+      "screenshots": [
+        "IMG_4897.PNG（ステータス画面・左側固有アビリティ）",
+        "IMG_4898.PNG（アビリティ詳細画面）"
+      ],
+      "verified": true,
+      "registered_at": "2026-12-08",
+      "notes": "SSS超進化版。既存の通常版を維持。右側欄は除外。所持数は画像未確認のため既定値1。"
+    },
+    {
+      "equipment_uid": "eq000325",
+      "method": "screenshot",
+      "source_file": "20261208.zip",
+      "screenshots": [
+        "IMG_4899.PNG（ステータス画面・左側固有アビリティ）",
+        "IMG_4900.PNG（アビリティ詳細画面）"
+      ],
+      "verified": true,
+      "registered_at": "2026-12-08",
+      "notes": "SSS超進化版。既存の通常版を維持。右側欄は除外。強化・進化MAX表示。所持数は画像未確認のため既定値1。"
+    },
+    {
+      "equipment_uid": "eq000326",
+      "method": "screenshot",
+      "source_file": "20261208.zip",
+      "screenshots": [
+        "IMG_4901.PNG（ステータス画面・左側固有アビリティ）",
+        "IMG_4902.PNG（アビリティ詳細画面）"
+      ],
+      "verified": true,
+      "registered_at": "2026-12-08",
+      "notes": "SSS超進化版。既存の通常版を維持。右側欄は除外。強化・進化MAX表示。所持数は画像未確認のため既定値1。"
+    },
+    {
+      "equipment_uid": "eq000327",
+      "method": "screenshot",
+      "source_file": "20261208.zip",
+      "screenshots": [
+        "IMG_4903.PNG（ステータス画面・左側固有アビリティ）",
+        "IMG_4904.PNG（アビリティ詳細画面）"
+      ],
+      "verified": true,
+      "registered_at": "2026-12-08",
+      "notes": "SSS超進化版。既存の通常版を維持。右側欄は除外。所持数は画像未確認のため既定値1。"
+    },
+    {
+      "equipment_uid": "eq000328",
+      "method": "screenshot",
+      "source_file": "20261208.zip",
+      "screenshots": [
+        "IMG_4907.PNG（ステータス画面・左側固有アビリティ）",
+        "IMG_4908.PNG（アビリティ詳細画面）"
+      ],
+      "verified": true,
+      "registered_at": "2026-12-08",
+      "notes": "SSS超進化版。既存の通常版を維持。右側欄は除外。所持数は画像未確認のため既定値1。"
+    },
+    {
+      "equipment_uid": "eq000329",
+      "method": "screenshot",
+      "source_file": "20261208.zip",
+      "screenshots": [
+        "IMG_4909.PNG（ステータス画面・左側固有アビリティ）",
+        "IMG_4910.PNG（アビリティ詳細画面）"
+      ],
+      "verified": true,
+      "registered_at": "2026-12-08",
+      "notes": "SSS超進化版。既存の通常版を維持。右側欄は除外。所持数は画像未確認のため既定値1。"
+    },
+    {
+      "equipment_uid": "eq000330",
+      "method": "screenshot_and_video",
+      "source_file": "20261208.zip",
+      "screenshots": [
+        "IMG_4911.PNG（ステータス画面・左側固有アビリティ）"
+      ],
+      "video_file": "ScreenRecording_12-08-2026 09-31-59_1.MP4",
+      "video_frames_seconds": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "verified": true,
+      "registered_at": "2026-12-08",
+      "notes": "SSS超進化版。既存の通常版を維持。右側欄は除外。所持数は画像未確認のため既定値1。"
     }
   ]
 }
